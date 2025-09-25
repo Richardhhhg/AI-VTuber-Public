@@ -1,0 +1,8 @@
+transformers>=4.53.3
+huggingface_hub[hf_xet]
+websockets
+sounddevice
+datasets[audio]
+soundfile
+torchcodec
+whisper

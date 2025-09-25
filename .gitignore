@@ -1,0 +1,7 @@
+__pycache__/
+secrets.env
+output.wav
+input.wav
+.venv
+memory.json
+pyproject.toml
